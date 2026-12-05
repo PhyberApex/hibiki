@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.9.1](https://github.com/PhyberApex/hibiki/compare/v1.9.0...v1.9.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update dependency music-metadata to v13 ([#864](https://github.com/PhyberApex/hibiki/issues/864)) ([d945b5c](https://github.com/PhyberApex/hibiki/commit/d945b5c41bd5bfa86cecf970bf1df370e5ba7d04))
+
 ## [1.9.0](https://github.com/PhyberApex/hibiki/compare/v1.8.0...v1.9.0) (2026-11-26)
 
 
