@@ -242,7 +242,7 @@ importers:
         version: 1.0.3
       music-metadata:
         specifier: ^13.0.0
-        version: 13.0.4(supports-color@8.1.1)
+        version: 13.0.5(supports-color@8.1.1)
       node-audio-mixer:
         specifier: ^2.1.0
         version: 2.2.0
@@ -4151,8 +4151,8 @@ packages:
   murmur-32@0.2.0:
     resolution: {integrity: sha512-ZkcWZudylwF+ir3Ld1n7gL6bI2mQAzXvSobPwVtu8aYi2sbXeipeSkdcanRLzIofLcM5F53lGaKm2dk7orBi7Q==}
 
-  music-metadata@13.0.4:
-    resolution: {integrity: sha512-mQ/G85qt2deSYjktizgi/6GCsbuvosVzi5phLj+y3Hze7A9byDJACXzMgOneEDBE5n2gbJ9S4bPOzpvAew2F7w==}
+  music-metadata@13.0.5:
+    resolution: {integrity: sha512-X/J4Zg956RSbcujM2PA3RYAV5LbS2QRneg96oLFLjLnc+i3cCwOXVLTgatcgmCsJEAY4DD9Y02n+3wMHzeORaw==}
     engines: {node: '>=22'}
 
   nan@2.27.0:
@@ -10022,7 +10022,7 @@ snapshots:
       imul: 1.0.1
     optional: true
 
-  music-metadata@13.0.4(supports-color@8.1.1):
+  music-metadata@13.0.5(supports-color@8.1.1):
     dependencies:
       '@borewit/text-codec': 0.2.3
       '@tokenizer/token': 0.3.0
