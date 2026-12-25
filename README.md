@@ -264,6 +264,10 @@ See [e2e/README.md](e2e/README.md) for details on sidecar bot setup and optional
 
 Contributions are welcome. See **[CONTRIBUTING.md](CONTRIBUTING.md)** for setup, running lint and tests, how to submit changes, and our [AI policy](CONTRIBUTING.md#ai-policy).
 
+## Author
+
+Made by [Janis Walliser (PhyberApex)](https://phyberapex.de).
+
 ## License
 
 [MIT](LICENSE)
