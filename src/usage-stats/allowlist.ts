@@ -11,11 +11,11 @@
  * fixed pattern, for values that are public by nature (`pattern`: a Registry
  * entry id, the app version).
  */
-export type UsageStatsValueRule
-  = | { type: 'enum', values: readonly string[] }
-    | { type: 'count' }
-    | { type: 'boolean' }
-    | { type: 'pattern', pattern: RegExp }
+export type UsageStatsValueRule =
+  | { type: 'enum', values: readonly string[] }
+  | { type: 'count' }
+  | { type: 'boolean' }
+  | { type: 'pattern', pattern: RegExp }
 
 const TARGET: UsageStatsValueRule = {
   type: 'enum',

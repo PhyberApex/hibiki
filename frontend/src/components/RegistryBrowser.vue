@@ -25,8 +25,7 @@ const filtered = computed(() => {
     e.name.toLowerCase().includes(q)
     || e.author.toLowerCase().includes(q)
     || e.description.toLowerCase().includes(q)
-    || e.tags.some(t => t.toLowerCase().includes(q)),
-  )
+    || e.tags.some(t => t.toLowerCase().includes(q)))
 })
 
 /**

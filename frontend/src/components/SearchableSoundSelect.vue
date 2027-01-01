@@ -25,8 +25,7 @@ const listEl = ref<HTMLDivElement | null>(null)
 let blurTimer: ReturnType<typeof setTimeout> | null = null
 
 const selectedOption = computed(() =>
-  props.options.find(o => o.id === props.modelValue),
-)
+  props.options.find(o => o.id === props.modelValue))
 
 const displayText = computed(() => {
   if (open.value)
@@ -39,8 +38,7 @@ const filteredOptions = computed(() => {
   if (!q)
     return props.options
   return props.options.filter(o =>
-    o.name.toLowerCase().includes(q),
-  )
+    o.name.toLowerCase().includes(q))
 })
 
 const highlightedId = computed(() => {

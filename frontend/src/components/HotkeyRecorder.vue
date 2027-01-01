@@ -22,8 +22,7 @@ const armed = ref(false)
 const warning = computed(() =>
   props.modelValue && isBareTypingKey(props.modelValue)
     ? 'A key without Ctrl, Alt or Super is taken from every other app while Hibiki runs.'
-    : null,
-)
+    : null)
 
 function arm() {
   armed.value = true

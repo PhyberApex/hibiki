@@ -56,8 +56,7 @@ const activeTab = computed(() => tabs.value.find(t => t.id === activeTabId.value
 const isCurrentPageBookmarked = computed(() =>
   activeTab.value
     ? bookmarks.value.some(b => b.url === activeTab.value!.url)
-    : false,
-)
+    : false)
 const activeTabRouted = computed(() => activeTabId.value != null && routedTabs.isRouted(activeTabId.value))
 const activeTabVolume = computed(() => (activeTabId.value != null
   ? routedTabs.tabVolume(activeTabId.value)

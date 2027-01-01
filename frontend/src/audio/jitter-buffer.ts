@@ -11,9 +11,9 @@ export const JITTER_BUFFER_MS = 100
 /** Audio queued further ahead than this is a backlog from a frozen renderer; dropping it keeps latency bounded. */
 export const MAX_QUEUED_MS = 500
 
-export type ScheduleResult
-  = | { kind: 'play', startAt: number, underrun: boolean }
-    | { kind: 'drop' }
+export type ScheduleResult =
+  | { kind: 'play', startAt: number, underrun: boolean }
+  | { kind: 'drop' }
 
 export class JitterBuffer {
   private nextTime: number | null = null
