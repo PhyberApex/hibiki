@@ -242,7 +242,7 @@ importers:
         version: 1.0.3
       music-metadata:
         specifier: ^13.0.0
-        version: 13.7.0
+        version: 13.8.0
       node-audio-mixer:
         specifier: ^2.1.0
         version: 2.2.0
@@ -694,8 +694,8 @@ packages:
     resolution: {integrity: sha512-6zABk/ECA/QYSCQ1NGiVwwbQerUCZ+TQbp64Q3AgmfNvurHH0j8TtXa1qbShXA6qqkpAj4V5W8pP6mLe1mcMqA==}
     engines: {node: '>=18'}
 
-  '@borewit/text-codec@0.2.3':
-    resolution: {integrity: sha512-49CycTz1aAZmvFcwkeFyhud1HUmRIB5Tabf7ALV+VA4Iu85MTfz2cUwzPagMFAdVBvrWdkCxG67I30tUwwpKsw==}
+  '@borewit/text-codec@1.0.0':
+    resolution: {integrity: sha512-pUdMADLizaWPvHsfdzbbOSjVwUoc6giqbMJlqXKNfWL9BlZ6ylKVDtHyb+AexhtlweGIsbobALKvhaBqbcq7fA==}
 
   '@cacheable/memory@2.2.0':
     resolution: {integrity: sha512-CTLKqLItRCEixEAewD3/j9DB3/o96gpTPD4eJ1v+DGOlxZRZncRQkGYqqnAGCscYd6RNeXfGeiuCphsPtqyIfQ==}
@@ -4111,8 +4111,8 @@ packages:
   murmur-32@0.2.0:
     resolution: {integrity: sha512-ZkcWZudylwF+ir3Ld1n7gL6bI2mQAzXvSobPwVtu8aYi2sbXeipeSkdcanRLzIofLcM5F53lGaKm2dk7orBi7Q==}
 
-  music-metadata@13.7.0:
-    resolution: {integrity: sha512-+/vpn69y8HbGjgDO3P1R1CTu1rgqA/BST/kKFy4Q38EEYEriCHEJ2/C2xXlae48z3WQfTXB/DZwIXGvndgFW+A==}
+  music-metadata@13.8.0:
+    resolution: {integrity: sha512-KgJZsOGQ/WKaQgNdvrEqxQ210YPP61Cts/wTYmJZkbMnu1ERa4Nii+PxsNgJU2OPTqGOoSlQR3Am70+eBQZ9UA==}
     engines: {node: '>=20'}
 
   nan@2.27.0:
@@ -4886,8 +4886,8 @@ packages:
     resolution: {integrity: sha512-41wJyvKep3yT2tyPqX/4blcfybknGB4D+oETKLs7Q76UiPqRpUJK3hr1nxelyYO0PHKVzJwlu0aCeEAsGI6rpw==}
     engines: {node: '>=20'}
 
-  token-types@6.2.1:
-    resolution: {integrity: sha512-FxXI5//am2o0yQYSKpBU+suNWz6sQOL4Mtx8joVCQ506nnf8V/S/l+9iSH2FwDLK4EyHHf0eVv6U3P6okpKWdw==}
+  token-types@6.2.2:
+    resolution: {integrity: sha512-NKp83p861xYP2DLeZ64ZLr2sAge8ihIGMyt6f1Z5StZO52URrNN094/jATTFRWxJ/sIHnV2hhfitEZ83kgHYdA==}
     engines: {node: '>=14.16'}
 
   toml-eslint-parser@1.0.3:
@@ -5821,7 +5821,7 @@ snapshots:
 
   '@bcoe/v8-coverage@1.0.2': {}
 
-  '@borewit/text-codec@0.2.3': {}
+  '@borewit/text-codec@1.0.0': {}
 
   '@cacheable/memory@2.2.0':
     dependencies:
@@ -9992,13 +9992,13 @@ snapshots:
       imul: 1.0.1
     optional: true
 
-  music-metadata@13.7.0:
+  music-metadata@13.8.0:
     dependencies:
-      '@borewit/text-codec': 0.2.3
+      '@borewit/text-codec': 1.0.0
       '@tokenizer/token': 1.0.0
       media-typer: 2.0.0
       strtok3: 10.10.1
-      token-types: 6.2.1
+      token-types: 6.2.2
       win-guid: 0.2.1
 
   nan@2.27.0:
@@ -10717,9 +10717,9 @@ snapshots:
       '@sindresorhus/base62': 1.0.0
       reserved-identifiers: 1.2.0
 
-  token-types@6.2.1:
+  token-types@6.2.2:
     dependencies:
-      '@borewit/text-codec': 0.2.3
+      '@borewit/text-codec': 1.0.0
       '@tokenizer/token': 1.0.0
       ieee754: 1.2.1
 
