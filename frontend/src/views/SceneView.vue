@@ -197,8 +197,7 @@ const sceneId = computed(() => {
 })
 
 const hasSounds = computed(() =>
-  ambienceSounds.value.length > 0 || musicSounds.value.length > 0 || effectsSounds.value.length > 0,
-)
+  ambienceSounds.value.length > 0 || musicSounds.value.length > 0 || effectsSounds.value.length > 0)
 
 const hasAnySoundMissing = computed(() => {
   const s = scene.value

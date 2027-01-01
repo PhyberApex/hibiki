@@ -24,13 +24,13 @@ export interface TrackMetadata {
 }
 
 /** Health events the renderer's Local sink reports over IPC (ADR-0004). */
-export type LocalSinkHealth
-  = | { type: 'started', sampleRate?: number }
-    | { type: 'suspended' }
-    | { type: 'resumed' }
-    | { type: 'underruns', count: number }
-    | { type: 'deviceLost', message?: string }
-    | { type: 'failed', message?: string }
+export type LocalSinkHealth =
+  | { type: 'started', sampleRate?: number }
+  | { type: 'suspended' }
+  | { type: 'resumed' }
+  | { type: 'underruns', count: number }
+  | { type: 'deviceLost', message?: string }
+  | { type: 'failed', message?: string }
 
 /** Per-Scene outcome of `warmEffects`. */
 export interface WarmEffectsResult {

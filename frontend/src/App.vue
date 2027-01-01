@@ -41,8 +41,7 @@ function dismissStorageWarnings() {
  */
 const e2eeNotReadyEntry = computed(() =>
   // only a Discord Target has a voice connection, so only it can carry the flag
-  player.playerState.find(g => g.e2eeNotReady) ?? null,
-)
+  player.playerState.find(g => g.e2eeNotReady) ?? null)
 const e2eeWarningDismissed = ref(false)
 const showE2eeWarning = computed(() => Boolean(e2eeNotReadyEntry.value) && !e2eeWarningDismissed.value)
 
@@ -118,8 +117,7 @@ onUnmounted(() => {
 })
 
 const connectedGuild = computed(() =>
-  player.directory.find(g => g.guildId === player.connectedGuildId) ?? null,
-)
+  player.directory.find(g => g.guildId === player.connectedGuildId) ?? null)
 const isWelcome = computed(() => route.path === '/')
 
 const botStatusPulse = computed(() => {
@@ -180,8 +178,7 @@ function channelDotPulse(guildId: string, channelId: string): string[] {
 }
 
 const showStorageWarnings = computed(() =>
-  !storageWarningsDismissed.value && storageWarnings.value.length > 0,
-)
+  !storageWarningsDismissed.value && storageWarnings.value.length > 0)
 </script>
 
 <template>

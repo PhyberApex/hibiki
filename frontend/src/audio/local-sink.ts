@@ -11,13 +11,13 @@ import { outputDeviceRouter } from './output-device'
  * dead sink shows up in hibiki.log and stops playback.
  */
 
-export type LocalSinkHealth
-  = | { type: 'started', sampleRate?: number }
-    | { type: 'suspended' }
-    | { type: 'resumed' }
-    | { type: 'underruns', count: number }
-    | { type: 'deviceLost', message?: string }
-    | { type: 'failed', message?: string }
+export type LocalSinkHealth =
+  | { type: 'started', sampleRate?: number }
+  | { type: 'suspended' }
+  | { type: 'resumed' }
+  | { type: 'underruns', count: number }
+  | { type: 'deviceLost', message?: string }
+  | { type: 'failed', message?: string }
 
 export interface SinkBufferSourceLike {
   buffer: unknown

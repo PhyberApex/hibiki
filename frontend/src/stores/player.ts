@@ -66,8 +66,7 @@ export const usePlayerStore = defineStore('player', () => {
   const scenePlaying = computed(() => playingSceneId.value !== null)
 
   const selectedGuildState = computed(() =>
-    playerState.value.find(g => g.guildId === guildId.value),
-  )
+    playerState.value.find(g => g.guildId === guildId.value))
   const isJoined = computed(() => !!selectedGuildState.value?.connectedChannelId)
   /** The id playback calls are addressed to: `LOCAL_TARGET_ID` while Local is active, else the selected guild. */
   const targetId = computed(() => (activeTarget.value === 'local'
@@ -285,8 +284,7 @@ export const usePlayerStore = defineStore('player', () => {
 
   watch([playerState, targetId], syncBackendEffects, { deep: true })
   const connectedGuildId = computed(() =>
-    playerState.value.find(g => g.connectedChannelId)?.guildId ?? '',
-  )
+    playerState.value.find(g => g.connectedChannelId)?.guildId ?? '')
 
   async function loadState() {
     try {

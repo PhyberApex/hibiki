@@ -13,13 +13,13 @@ export interface UsageStatsSettings {
  * The events the renderer emits. The backend allowlist (`src/usage-stats/allowlist.ts`)
  * is what actually decides what leaves the machine; this only keeps call sites honest.
  */
-export type UsageStatsEvent
-  = | { name: 'scene-play', data: { musicMode: MusicMode, music: number, ambience: number, effects: number, target: OutputTargetKind } }
-    | { name: 'target-switch', data: { target: OutputTargetKind } }
-    | { name: 'routed-tab-toggle', data: { routed: boolean, target: OutputTargetKind } }
-    | { name: 'hotkey-fired', data: { kind: 'scene' | 'effect' | 'action' } }
-    | { name: 'vision-analyze', data: { provider: VisionProviderId } }
-    | { name: 'registry-install', data: { entryId: string } }
+export type UsageStatsEvent =
+  | { name: 'scene-play', data: { musicMode: MusicMode, music: number, ambience: number, effects: number, target: OutputTargetKind } }
+  | { name: 'target-switch', data: { target: OutputTargetKind } }
+  | { name: 'routed-tab-toggle', data: { routed: boolean, target: OutputTargetKind } }
+  | { name: 'hotkey-fired', data: { kind: 'scene' | 'effect' | 'action' } }
+  | { name: 'vision-analyze', data: { provider: VisionProviderId } }
+  | { name: 'registry-install', data: { entryId: string } }
 
 let currentRoutePattern: () => string = () => '/'
 
